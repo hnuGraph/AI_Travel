@@ -1,0 +1,15 @@
+# api_url: http://maas-api.cn-huabei-1.xf-yun.com/v1
+# api_key: 'sk-rj8CIIyNuIwcpcDOEbCdC8E6Cd2c4f6088A3C8BaE24c4eDe'
+api_url: https://api.deepseek.com
+api_key: sk-***
+model_name: deepseek-reasoner
+indent: '    '
+lineno: 1821
+extra_lineno: 1523
+max_concurrency: 20
+extra_indent: '            '
+problem_file: '/app/data/raw_data/question.json'
+code_path: '/app/output/code'
+template_file: '/app/data/code/template_multi_stage.py'
+question_prompt: '/app/output/predict.json'
+log_path: '/app/user_data/logs'
