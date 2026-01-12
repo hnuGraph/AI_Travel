@@ -1,5 +1,3 @@
-# api_url: http://maas-api.cn-huabei-1.xf-yun.com/v1
-# api_key: 'sk-rj8CIIyNuIwcpcDOEbCdC8E6Cd2c4f6088A3C8BaE24c4eDe'
 api_url: https://api.deepseek.com
 api_key: sk-***
 model_name: deepseek-reasoner
